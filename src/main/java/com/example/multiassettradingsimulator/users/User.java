@@ -1,0 +1,30 @@
+package com.example.multiassettradingsimulator.users;
+
+public abstract class User {
+    private String userID;
+    private String userName;
+
+    public User(String userID, String userName) {
+        this.userID = userID;
+        this.userName = userName;
+    }
+
+    public String getUserID() {
+        return userID;
+    }
+
+    public void setUserID(String userID) {
+        this.userID = userID;
+    }
+
+    public String getUserName() {
+        return userName;
+    }
+
+    public void setUserName(String userName) {
+        this.userName = userName;
+    }
+
+//    public abstract void login();
+//    public abstract void logout();
+}
